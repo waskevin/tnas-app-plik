@@ -1,9 +1,6 @@
 services:
   plik:
-    image: 
-rootgg/plik
-:
-1.4.3
+    image: rootgg/plik:1.4.3
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
