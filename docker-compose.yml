@@ -2,5 +2,9 @@ services:
   plik:
     image: rootgg/plik:1.4.3
     restart: unless-stopped
+    ports:
+      - "11018:8080"
+    volumes:
+      - ./data:/home/plik/server/files
     environment:
       TZ: Asia/Shanghai
